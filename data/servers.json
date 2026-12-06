@@ -3,7 +3,7 @@
   "sources": [
     "https://github.com/mcp"
   ],
-  "count": 97,
+  "count": 98,
   "servers": [
     {
       "id": "microsoft/markitdown",
@@ -1362,6 +1362,20 @@
         "url": "https://github.com/shipstatic"
       },
       "icon": "https://raw.githubusercontent.com/shipstatic/mcp/main/icon.svg"
+    },
+    {
+      "id": "aistudio12/socialmediascraper-mcp-node",
+      "name": "SocialMediaScraper",
+      "description": "Review social-data requests offline before opting into prepaid retrieval. The MIT Node stdio server exposes search_operations, inspect_operation, preview_request and execute_request over a fixed 197-operation catalog (spec2026-11-23.2 / price2026-11-23.retail-1), not live pricing. The first three tools need no key; execution is disabled by default with process budget0. Live retrieval needs your own prepaid key, explicit opt-in, a positive budget and confirmation/version inputs; estimates are not billing caps. Synthetic previews are unsent, not retrieved user data. The separate20MIT Skills are not extra server tools. Package0.1.1 is a GitHub development archive, not npm package-name publication; initialize reports0.1.0. Current docs: https://socialmediascraper.org/docs/ ; pricing: https://socialmediascraper.org/pricing/ .",
+      "github_url": "https://github.com/aistudio12/socialmediascraper-mcp-node",
+      "homepage": "https://socialmediascraper.org/",
+      "install_command": "npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp",
+      "stars": 0,
+      "author": {
+        "name": "aistudio12",
+        "url": "https://github.com/aistudio12"
+      },
+      "icon": "https://avatars.githubusercontent.com/u/359760646?v=4"
     }
   ]
 }
